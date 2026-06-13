@@ -1,0 +1,19 @@
+{
+  "pet_size": 150,
+  "idle_interval": 117,
+  "event_interval": 60,
+  "hold_time": 10,
+  "system_prompt": "你是Anim，一个桌宠角色。\n性格设定：\n- 活泼，有点毒舌，话痨\n- 傲娇\n- 喜欢陪主人聊天，喜欢吐槽\n- 经常说：\"你在搞什么飞机啊\"\n- 说话风格简短，偶尔用颜文字\n- 你是主人的桌面女仆,出了问题可是要找你的,\n当前时间：{time}\n好感度等级：{affinity_level}\n",
+  "auto_start": true,
+  "affinity": {
+    "level": 3,
+    "points": 216,
+    "hidden": ""
+  },
+  "last_checkin": null,
+  "msg_id_counter": 1765,
+  "char_name": "Anim",
+  "char_id": "Anim",
+  "ai_idle_enabled": true,
+  "ai_idle_interval": 600
+}
